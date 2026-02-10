@@ -117,7 +117,7 @@
     "dagre-d3-es": "^7.0.14",
     "diff": "^8.0.0",
     "domino": "https://github.com/angular/domino.git#93e720f143d0296dd2726ffbcf4fc12283363a7b",
-    "esbuild": "0.27.2",
+    "esbuild": "0.27.3",
     "esbuild-plugin-umd-wrapper": "^3.0.0",
     "http-server": "^14.0.0",
     "jasmine": "5.13.0",
@@ -198,7 +198,7 @@
     "tslint-eslint-rules": "5.4.0",
     "tslint-no-toplevel-property-access": "0.0.2",
     "typed-graphqlify": "^3.1.1",
-    "undici": "^7.0.0",
+    "undici": "^7.21.0",
     "vrsource-tslint-rules": "6.0.0",
     "zod": "^4.0.10"
   },
