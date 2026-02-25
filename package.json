@@ -74,7 +74,7 @@
     "@angular/platform-server": "workspace:*",
     "@angular/router": "workspace:*",
     "@angular/service-worker": "workspace:*",
-    "@angular/ssr": "21.1.0-rc.0",
+    "@angular/ssr": "21.1.5",
     "@angular/upgrade": "workspace: *",
     "@babel/cli": "7.28.6",
     "@babel/core": "7.29.0",
